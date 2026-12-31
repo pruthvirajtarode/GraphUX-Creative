@@ -1,0 +1,274 @@
+/* ==========================================================================
+   GraphUX Creative — Refined Editorial & UI/UX Studio Stylesheet
+   Palette: Warm Ivory (#FAF7F0), Obsidian (#121110), Brushed Gold (#B8924A)
+   ========================================================================== */
+
+:root {
+  --bg-ivory: #FAF7F0;
+  --surface-alabaster: #FFFDF9;
+  --surface-champagne: #F4EFE4;
+  --ink-obsidian: #121110;
+  --ink-charcoal: #24211E;
+  --ink-muted: #5E574E;
+  --accent-gold: #B8924A;
+  --accent-gold-bright: #D4B06A;
+  --accent-gold-soft: #EFE5D1;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+html,
+body {
+  background-color: var(--bg-ivory);
+  color: var(--ink-obsidian);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* Clean Warm Ivory Background */
+.ivory-canvas {
+  background-color: var(--bg-ivory);
+}
+
+/* Top Scroll Progress Hairline */
+#scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0%;
+  background: var(--accent-gold);
+  z-index: 100;
+  transition: width 0.08s linear;
+}
+
+/* Clean Architectural Top Bar */
+.site-header {
+  background: rgba(250, 247, 240, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(18, 17, 16, 0.08);
+  transition: box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.site-header.scrolled {
+  background: rgba(255, 253, 249, 0.97);
+  box-shadow: 0 8px 28px -16px rgba(18, 17, 16, 0.12);
+}
+
+/* Clean Editorial Hero Image Frame */
+.hero-frame {
+  border-radius: 20px;
+  background: var(--surface-alabaster);
+  border: 1px solid rgba(18, 17, 16, 0.1);
+  box-shadow: 0 24px 60px -28px rgba(18, 17, 16, 0.18);
+  overflow: hidden;
+}
+
+/* Service & Capability Cards — Calm, Confident Hover */
+.lux-card {
+  background: var(--surface-alabaster);
+  border: 1px solid rgba(18, 17, 16, 0.09);
+  box-shadow: 0 6px 24px -16px rgba(18, 17, 16, 0.08);
+  transition:
+    transform 0.3s var(--ease-editorial),
+    border-color 0.25s ease,
+    box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.lux-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(184, 146, 74, 0.55);
+  box-shadow: 0 18px 40px -20px rgba(18, 17, 16, 0.14);
+}
+
+/* Portfolio / Case Study Cards */
+.work-card {
+  background: var(--surface-alabaster);
+  border: 1px solid rgba(18, 17, 16, 0.09);
+  box-shadow: 0 8px 28px -18px rgba(18, 17, 16, 0.1);
+  transition:
+    transform 0.35s var(--ease-editorial),
+    border-color 0.25s ease,
+    box-shadow 0.35s ease;
+  cursor: pointer;
+}
+
+.work-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(184, 146, 74, 0.55);
+  box-shadow: 0 24px 48px -22px rgba(18, 17, 16, 0.16);
+}
+
+.work-card .work-img {
+  transition: transform 0.6s var(--ease-editorial);
+}
+
+.work-card:hover .work-img {
+  transform: scale(1.03);
+}
+
+/* Filter Pills */
+.filter-pill {
+  transition: all 0.22s ease;
+}
+
+.filter-pill.active {
+  background: var(--ink-obsidian);
+  color: var(--bg-ivory);
+  border-color: var(--ink-obsidian);
+}
+
+/* Primary Buttons */
+.btn-obsidian {
+  background: var(--ink-obsidian);
+  color: var(--bg-ivory);
+  border: 1px solid var(--ink-obsidian);
+  transition:
+    transform 0.25s var(--ease-editorial),
+    background 0.22s ease,
+    border-color 0.22s ease,
+    color 0.22s ease;
+}
+
+.btn-obsidian:hover {
+  background: var(--accent-gold);
+  border-color: var(--accent-gold);
+  color: var(--ink-obsidian);
+  transform: translateY(-1px);
+}
+
+.btn-gold-outline {
+  background: var(--surface-alabaster);
+  color: var(--ink-obsidian);
+  border: 1px solid rgba(18, 17, 16, 0.2);
+  transition:
+    transform 0.25s var(--ease-editorial),
+    background 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.btn-gold-outline:hover {
+  background: var(--surface-champagne);
+  border-color: var(--ink-obsidian);
+  transform: translateY(-1px);
+}
+
+/* Subtle Scroll Reveal */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s ease, transform 0.6s var(--ease-editorial);
+}
+
+.reveal-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Modals */
+.modal-overlay {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease;
+}
+
+.modal-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-panel {
+  transform: translateY(16px) scale(0.97);
+  opacity: 0;
+  transition: transform 0.3s var(--ease-editorial), opacity 0.22s ease;
+}
+
+.modal-overlay.open .modal-panel {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+/* Mobile Drawer */
+.mobile-drawer {
+  display: none;
+}
+
+.mobile-drawer.open {
+  display: block;
+}
+
+/* FAQ Accordion */
+.faq-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease, opacity 0.25s ease;
+  opacity: 0;
+}
+
+.faq-item.open .faq-body {
+  max-height: 260px;
+  opacity: 1;
+}
+
+.faq-item.open .faq-icon {
+  transform: rotate(45deg);
+}
+
+.faq-icon {
+  transition: transform 0.25s var(--ease-editorial);
+}
+
+/* Toast Notification */
+#toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(80px);
+  opacity: 0;
+  z-index: 120;
+  transition: all 0.32s var(--ease-editorial);
+  pointer-events: none;
+}
+
+#toast.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-ivory);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CFC4AE;
+  border-radius: 999px;
+  border: 2px solid var(--bg-ivory);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-gold);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-up {
+    opacity: 1;
+    transform: none;
+  }
+}

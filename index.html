@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GraphUX Creative — Graphic Design &amp; UI/UX Studio</title>
+  <meta name="description" content="GraphUX Creative is an Indian UI/UX and Graphic Design studio led by CEO Umagauri Tammewar. Websites, Mobile Apps, Brand Identity, Social Campaigns, and Investor Pitch Decks." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F0', alabaster: '#FFFDF9', champagne: '#F4EFE4',
+            obsidian: '#121110', charcoal: '#24211E', muted: '#5E574E',
+            gold: '#B8924A', goldbright: '#D4B06A', goldsoft: '#EFE5D1',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="home" class="ivory-canvas min-h-screen antialiased selection:bg-goldsoft selection:text-obsidian">
+  <div id="site-header-mount"></div>
+
+  <!-- 1. HERO SECTION -->
+  <section id="hero" class="pt-14 pb-20 sm:pt-20 sm:pb-24 px-5 sm:px-8">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 text-center lg:text-left">
+        <p class="text-xs font-bold uppercase tracking-[0.22em] text-gold mb-4">
+          UI/UX &amp; Brand Design Studio · India
+        </p>
+
+        <h1 class="font-display text-4xl sm:text-6xl xl:text-[4.4rem] font-semibold text-obsidian leading-[1.04] tracking-tight mb-6">
+          Elevated <span class="italic text-gold">UI/UX Design</span> &amp; distinctive <span class="italic">brand identity</span> built to convert.
+        </h1>
+
+        <p class="text-base sm:text-lg text-muted leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8">
+          Founded and led by CEO <strong class="text-obsidian font-semibold">Umagauri Tammewar</strong>, GraphUX Creative partners with startups, growing businesses, and creators to craft cohesive brand identities, high-impact social campaigns, and intuitive web &amp; mobile interfaces.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3.5">
+          <button onclick="openPitchModal()" class="btn-obsidian rounded-full px-7 py-3.5 text-xs sm:text-sm font-bold uppercase tracking-[0.08em]">
+            Start a Project &rarr;
+          </button>
+          <a href="work.html" class="btn-gold-outline rounded-full px-7 py-3.5 text-xs sm:text-sm font-semibold">
+            View Selected Work
+          </a>
+        </div>
+
+        <div class="mt-10 pt-7 border-t border-obsidian/10 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0 text-center lg:text-left">
+          <div>
+            <p class="font-display text-3xl font-bold text-obsidian">12<span class="text-gold">+</span></p>
+            <p class="text-[10px] font-bold uppercase tracking-[0.14em] text-muted mt-0.5">Core Specialties</p>
+          </div>
+          <div>
+            <p class="font-display text-3xl font-bold text-obsidian">2</p>
+            <p class="text-[10px] font-bold uppercase tracking-[0.14em] text-muted mt-0.5">Design Divisions</p>
+          </div>
+          <div>
+            <p class="font-display text-3xl font-bold text-obsidian">Pan-India</p>
+            <p class="text-[10px] font-bold uppercase tracking-[0.14em] text-muted mt-0.5">Remote Studio</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <div class="hero-frame">
+          <img
+            src="assets/images/hero-studio.jpg"
+            alt="GraphUX Creative design studio showcase featuring web interface and brand stationery"
+            class="w-full h-full object-cover aspect-[16/11] block"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. STUDIO DISCIPLINES BAR -->
+  <section class="border-y border-obsidian/10 bg-alabaster py-7 px-5 sm:px-8">
+    <div class="max-w-7xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-6 text-center lg:text-left">
+      <a href="services.html" class="group lg:border-r lg:border-obsidian/10 lg:pr-6">
+        <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-gold mb-1">01 · Digital Products</p>
+        <p class="text-sm font-semibold text-obsidian group-hover:text-gold transition-colors">Website &amp; Mobile App UI/UX</p>
+      </a>
+      <a href="services.html" class="group lg:border-r lg:border-obsidian/10 lg:pr-6">
+        <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-gold mb-1">02 · Brand Systems</p>
+        <p class="text-sm font-semibold text-obsidian group-hover:text-gold transition-colors">Logos, Identity &amp; Typography</p>
+      </a>
+      <a href="services.html" class="group lg:border-r lg:border-obsidian/10 lg:pr-6">
+        <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-gold mb-1">03 · Marketing Design</p>
+        <p class="text-sm font-semibold text-obsidian group-hover:text-gold transition-colors">Social Campaigns &amp; Pitch Decks</p>
+      </a>
+      <a href="packages.html" class="group">
+        <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-gold mb-1">04 · Implementation</p>
+        <p class="text-sm font-semibold text-obsidian group-hover:text-gold transition-colors">Responsive HTML, CSS, JS &amp; React</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- 3. FEATURED WORK PREVIEW (3 HIGHLIGHTS -> FULL WORK PAGE) -->
+  <section class="py-20 sm:py-24 px-5 sm:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-up">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold mb-2">Featured Work</p>
+          <h2 class="font-display text-4xl sm:text-5xl font-semibold text-obsidian">Selected client showcases</h2>
+        </div>
+        <a href="work.html" class="btn-gold-outline rounded-full px-6 py-3 text-xs font-bold uppercase tracking-[0.1em] self-start md:self-auto">
+          View All 5 Case Studies &rarr;
+        </a>
+      </div>
+
+      <div id="home-featured-work" class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal-up"></div>
+    </div>
+  </section>
+
+  <!-- 4. WHY BUSINESSES CHOOSE GRAPHUX -->
+  <section class="py-20 sm:py-24 px-5 sm:px-8 border-t border-obsidian/10 bg-alabaster/70">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-12 gap-10 items-start reveal-up">
+        <div class="lg:col-span-4">
+          <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold mb-2">Why GraphUX Creative</p>
+          <h2 class="font-display text-4xl font-semibold text-obsidian leading-tight mb-4">
+            Built for business reliability
+          </h2>
+          <p class="text-sm text-muted leading-relaxed mb-6">
+            Clients choose us for refined visual craft, direct leadership communication, and deliverables ready to launch.
+          </p>
+          <a href="about.html" class="text-xs font-bold uppercase tracking-[0.14em] text-obsidian border-b border-gold pb-1 hover:text-gold transition-colors">
+            Meet Founder Umagauri Tammewar &rarr;
+          </a>
+        </div>
+
+        <div class="lg:col-span-8 grid sm:grid-cols-2 gap-5">
+          <div class="bg-ivory border border-obsidian/10 rounded-2xl p-6">
+            <p class="text-xs font-bold uppercase tracking-wider text-gold mb-2">01 · Founder-Led Execution</p>
+            <h3 class="font-display text-2xl font-bold text-obsidian mb-1.5">Direct Studio Leadership</h3>
+            <p class="text-sm text-muted leading-relaxed">Work directly with founder Umagauri Tammewar from kickoff to final handover — no handoffs or miscommunication.</p>
+          </div>
+          <div class="bg-ivory border border-obsidian/10 rounded-2xl p-6">
+            <p class="text-xs font-bold uppercase tracking-wider text-gold mb-2">02 · Full Ownership</p>
+            <h3 class="font-display text-2xl font-bold text-obsidian mb-1.5">100% Source File Handover</h3>
+            <p class="text-sm text-muted leading-relaxed">Receive organized Figma files, editable Canva templates, print-ready exports, and clean code with full commercial rights.</p>
+          </div>
+          <div class="bg-ivory border border-obsidian/10 rounded-2xl p-6">
+            <p class="text-xs font-bold uppercase tracking-wider text-gold mb-2">03 · Fixed Milestones</p>
+            <h3 class="font-display text-2xl font-bold text-obsidian mb-1.5">Transparent INR Pricing</h3>
+            <p class="text-sm text-muted leading-relaxed">Every engagement starts with a clear written scope, timeline, and milestone schedule — zero hidden surprises.</p>
+          </div>
+          <div class="bg-ivory border border-obsidian/10 rounded-2xl p-6">
+            <p class="text-xs font-bold uppercase tracking-wider text-gold mb-2">04 · Post-Launch Care</p>
+            <h3 class="font-display text-2xl font-bold text-obsidian mb-1.5">14-Day Launch Support</h3>
+            <p class="text-sm text-muted leading-relaxed">We remain available for 14 days after handover to assist with minor refinements, exports, or developer questions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. EXECUTIVE CALL-TO-ACTION BANNER -->
+  <section class="py-20 px-5 sm:px-8 border-t border-obsidian/10">
+    <div class="max-w-5xl mx-auto bg-obsidian text-ivory rounded-3xl p-10 sm:p-14 border border-gold/30 text-center reveal-up">
+      <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-goldbright mb-3">Ready to Begin?</p>
+      <h2 class="font-display text-4xl sm:text-5xl font-semibold text-ivory leading-tight mb-4">
+        Let's build a brand and digital presence that wins clients.
+      </h2>
+      <p class="text-sm sm:text-base text-ivory/70 max-w-xl mx-auto mb-8 leading-relaxed">
+        Explore our transparent packages, estimate your custom INR investment in seconds, or send a project brief directly via WhatsApp or Email.
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-3.5">
+        <a href="estimator.html" class="bg-gold hover:bg-goldbright text-obsidian px-7 py-3.5 rounded-full text-xs font-bold uppercase tracking-[0.12em] transition-colors">
+          Estimate Project Cost &rarr;
+        </a>
+        <a href="contact.html" class="bg-ivory/10 hover:bg-ivory/20 text-ivory border border-ivory/25 px-7 py-3.5 rounded-full text-xs font-semibold uppercase tracking-[0.1em] transition-colors">
+          Contact Studio
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

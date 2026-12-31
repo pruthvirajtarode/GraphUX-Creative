@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Engagement Packages — GraphUX Creative</title>
+  <meta name="description" content="Transparent INR engagement packages for Brand Identity, Website UI & Build, and Full Mobile App & Rebrand suites by GraphUX Creative." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F0', alabaster: '#FFFDF9', champagne: '#F4EFE4',
+            obsidian: '#121110', charcoal: '#24211E', muted: '#5E574E',
+            gold: '#B8924A', goldbright: '#D4B06A', goldsoft: '#EFE5D1',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="packages" class="ivory-canvas min-h-screen antialiased selection:bg-goldsoft selection:text-obsidian">
+  <div id="site-header-mount"></div>
+
+  <main class="py-16 sm:py-20 px-5 sm:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold mb-2">Engagement Packages</p>
+        <h1 class="font-display text-4xl sm:text-6xl font-semibold text-obsidian mb-4">
+          Transparent starting investments
+        </h1>
+        <p class="text-base text-muted leading-relaxed">
+          Clear scopes tailored for Indian startups and growing businesses, complete with source files and structured feedback rounds.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+        <!-- Tier 1 -->
+        <div class="bg-alabaster border border-obsidian/10 rounded-2xl p-8 flex flex-col justify-between hover:border-gold/60 transition-colors">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-gold">01 · Brand Launch</span>
+            <h2 class="font-display text-3xl font-bold text-obsidian mt-2">Identity &amp; Social Kit</h2>
+            <p class="text-xs text-muted mt-1 mb-6">Ideal for new ventures, creators, and D2C brands building their visual foundation.</p>
+            <div class="pb-6 mb-6 border-b border-obsidian/10">
+              <p class="text-[11px] uppercase tracking-wider text-muted font-semibold">Starting at</p>
+              <p class="font-display text-4xl font-bold text-obsidian mt-1">₹12,000 <span class="text-xs font-sans font-medium text-muted">/ project</span></p>
+            </div>
+            <ul class="space-y-3 text-sm text-obsidian/85 mb-8">
+              <li class="flex items-start gap-2.5"><span class="text-gold font-bold">&mdash;</span><span>Primary Logo, Variations &amp; Brand Color/Font Guide</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-gold font-bold">&mdash;</span><span>6–8 Swipeable Instagram Carousels &amp; Feed Posts</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-gold font-bold">&mdash;</span><span>Editable Canva Brand Templates for Reuse</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-gold font-bold">&mdash;</span><span>2 Dedicated Revision Rounds · 7–10 Days Delivery</span></li>
+            </ul>
+          </div>
+          <button
+            onclick="openPitchModal({ budget: 'Under ₹15,000', deliverables: ['Logo & Brand Identity', 'Instagram Carousels'] })"
+            class="btn-gold-outline w-full py-3.5 rounded-full text-xs font-bold uppercase tracking-[0.12em]"
+          >
+            Select Brand Launch &rarr;
+          </button>
+        </div>
+
+        <!-- Tier 2 -->
+        <div class="bg-obsidian text-ivory border border-gold/45 rounded-2xl p-8 flex flex-col justify-between shadow-[0_24px_56px_-24px_rgba(18,17,16,0.4)]">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-goldbright">02 · Most Popular</span>
+              <span class="text-[10px] font-bold uppercase tracking-wider text-goldbright">Recommended</span>
+            </div>
+            <h2 class="font-display text-3xl font-bold text-ivory mt-2">Website UI &amp; Build</h2>
+            <p class="text-xs text-ivory/65 mt-1 mb-6">Complete conversion-ready company website or landing page designed and built.</p>
+            <div class="pb-6 mb-6 border-b border-gold/25">
+              <p class="text-[11px] uppercase tracking-wider text-ivory/60 font-semibold">Starting at</p>
+              <p class="font-display text-4xl font-bold text-ivory mt-1">₹25,000 <span class="text-xs font-sans font-medium text-ivory/60">/ project</span></p>
+            </div>
+            <ul class="space-y-3 text-sm text-ivory/90 mb-8">
+              <li class="flex items-start gap-2.5"><span class="text-goldbright font-bold">&mdash;</span><span>Custom Figma UI Design (Desktop &amp; Mobile)</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-goldbright font-bold">&mdash;</span><span>Interactive Clickable Prototype Before Coding</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-goldbright font-bold">&mdash;</span><span>Clean Responsive Front-End (HTML5/CSS3/JS/React)</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-goldbright font-bold">&mdash;</span><span>WhatsApp &amp; Email Lead Capture Integration</span></li>
+            </ul>
+          </div>
+          <button
+            onclick="openPitchModal({ budget: '₹15,000 – ₹40,000', deliverables: ['Website UI', 'Wireframes & Prototypes'] })"
+            class="w-full bg-gold hover:bg-goldbright text-obsidian py-3.5 rounded-full text-xs font-bold uppercase tracking-[0.12em] transition-colors"
+          >
+            Select Website Package &rarr;
+          </button>
+        </div>
+
+        <!-- Tier 3 -->
+        <div class="bg-alabaster border border-obsidian/10 rounded-2xl p-8 flex flex-col justify-between hover:border-gold/60 transition-colors">
+          <div>
+            <span class="text-[10px] font-bold uppercase tracking-[0.2em] text-gold">03 · Complete Suite</span>
+            <h2 class="font-display text-3xl font-bold text-obsidian mt-2">App UI &amp; Full Rebrand</h2>
+            <p class="text-xs text-muted mt-1 mb-6">End-to-end visual identity, mobile or web product UI, design system, and pitch deck.</p>
+            <div class="pb-6 mb-6 border-b border-obsidian/10">
+              <p class="text-[11px] uppercase tracking-wider text-muted font-semibold">Starting at</p>
+              <p class="font-display text-4xl font-bold text-obsidian mt-1">₹45,000<span class="text-gold">+</span> <span class="text-xs font-sans font-medium text-muted">/ custom</span></p>
+            </div>
+            <ul class="space-y-3 text-sm text-obsidian/85 mb-8">
+              <li class="flex items-start gap-2.5"><span class="text-gold font-bold">&mdash;</span><span>Full iOS/Android Mobile App or Multi-Page Web UI</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-gold font-bold">&mdash;</span><span>Scalable Figma Component Library &amp; Design System</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-gold font-bold">&mdash;</span><span>Complete Brand Identity + Investor Pitch Deck</span></li>
+              <li class="flex items-start gap-2.5"><span class="text-gold font-bold">&mdash;</span><span>Priority Studio Support &amp; Developer Handoff</span></li>
+            </ul>
+          </div>
+          <button
+            onclick="openPitchModal({ budget: '₹40,000 – ₹1,00,000', deliverables: ['Mobile App UI', 'Logo & Brand Identity', 'Wireframes & Prototypes'] })"
+            class="btn-gold-outline w-full py-3.5 rounded-full text-xs font-bold uppercase tracking-[0.12em]"
+          >
+            Request Custom Scope &rarr;
+          </button>
+        </div>
+      </div>
+
+      <!-- Custom Quote Callout -->
+      <div class="mt-16 bg-champagne/60 border border-obsidian/10 rounded-2xl p-8 sm:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div>
+          <h3 class="font-display text-3xl font-semibold text-obsidian">Need a tailored combination of deliverables?</h3>
+          <p class="text-sm text-muted mt-1">Use our interactive INR Cost &amp; Timeline Estimator to build your exact scope in seconds.</p>
+        </div>
+        <a href="estimator.html" class="btn-obsidian rounded-full px-7 py-3.5 text-xs font-bold uppercase tracking-[0.1em] shrink-0 text-center">
+          Open Cost Estimator &rarr;
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

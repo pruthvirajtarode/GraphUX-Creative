@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services &amp; Capabilities — GraphUX Creative</title>
+  <meta name="description" content="Explore all 12 UI/UX Design, Front-End Web Development, Brand Identity, Instagram Carousel, and Pitch Deck services offered by GraphUX Creative." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F0', alabaster: '#FFFDF9', champagne: '#F4EFE4',
+            obsidian: '#121110', charcoal: '#24211E', muted: '#5E574E',
+            gold: '#B8924A', goldbright: '#D4B06A', goldsoft: '#EFE5D1',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="services" class="ivory-canvas min-h-screen antialiased selection:bg-goldsoft selection:text-obsidian">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <!-- Services Directory -->
+    <section class="py-16 sm:py-20 px-5 sm:px-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="max-w-2xl mb-12">
+          <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold mb-2">Our Capabilities</p>
+          <h1 class="font-display text-4xl sm:text-6xl font-semibold text-obsidian leading-tight mb-4">
+            Services crafted for distinction
+          </h1>
+          <p class="text-base text-muted leading-relaxed">
+            Explore both our <strong class="text-obsidian">UI/UX Design</strong> and <strong class="text-obsidian">Graphic Design</strong> divisions. Select any card to view exact deliverables, tools used, and ideal use cases.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-2.5 mb-10" id="service-filters">
+          <button class="filter-pill active px-5 py-2.5 rounded-full border border-obsidian/15 text-xs font-bold uppercase tracking-wider" data-filter="all">All Services (12)</button>
+          <button class="filter-pill px-5 py-2.5 rounded-full bg-alabaster border border-obsidian/15 text-obsidian text-xs font-bold uppercase tracking-wider hover:border-gold" data-filter="uiux">UI/UX &amp; Web (6)</button>
+          <button class="filter-pill px-5 py-2.5 rounded-full bg-alabaster border border-obsidian/15 text-obsidian text-xs font-bold uppercase tracking-wider hover:border-gold" data-filter="graphic">Branding &amp; Graphics (6)</button>
+        </div>
+
+        <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- Tools, Craft & Delivery Standards -->
+    <section class="py-20 px-5 sm:px-8 border-t border-obsidian/10 bg-alabaster/70">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal-up">
+          <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold mb-2">Studio Stack &amp; Craft</p>
+          <h2 class="font-display text-4xl sm:text-5xl font-semibold text-obsidian">Tools, Craft &amp; Delivery Standards</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 reveal-up">
+          <div onclick="openInfoPopup('stack-design')" class="lux-card rounded-2xl p-8">
+            <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-gold mb-3">Design &amp; Front-End Suite</p>
+            <h3 class="font-display text-2xl font-bold text-obsidian mb-3">Figma, Canva, Photoshop &amp; Code</h3>
+            <p class="text-sm text-muted leading-relaxed mb-6">
+              Scalable UI systems in Figma, rapid brand kits in Canva, precision artwork in Adobe Photoshop, plus responsive builds in HTML5, CSS3, Bootstrap, JS &amp; React.js.
+            </p>
+            <span class="text-xs font-bold text-obsidian border-b border-gold pb-0.5">View proficiency details &rarr;</span>
+          </div>
+
+          <div onclick="openInfoPopup('stack-content')" class="lux-card rounded-2xl p-8">
+            <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-gold mb-3">Digital Storytelling</p>
+            <h3 class="font-display text-2xl font-bold text-obsidian mb-3">Video &amp; Social Content Design</h3>
+            <p class="text-sm text-muted leading-relaxed mb-6">
+              Short-form video edits in Canva, structured visual storytelling, and cohesive social media content built to hold attention across Instagram and LinkedIn.
+            </p>
+            <span class="text-xs font-bold text-obsidian border-b border-gold pb-0.5">Explore content workflow &rarr;</span>
+          </div>
+
+          <div onclick="openInfoPopup('stack-handoff')" class="lux-card rounded-2xl p-8">
+            <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-gold mb-3">Production &amp; Delivery</p>
+            <h3 class="font-display text-2xl font-bold text-obsidian mb-3">Clean Files &amp; Developer Handoff</h3>
+            <p class="text-sm text-muted leading-relaxed mb-6">
+              Every project ships with well-organized Figma libraries, editable Canva templates, print-ready exports, and clean code ready for launch.
+            </p>
+            <span class="text-xs font-bold text-obsidian border-b border-gold pb-0.5">See handover standards &rarr;</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

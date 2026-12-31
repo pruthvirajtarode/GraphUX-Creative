@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Cost Estimator — GraphUX Creative</title>
+  <meta name="description" content="Calculate an instant INR investment and delivery timeline estimate for your Website UI, Mobile App, Brand Identity, Social Media Kit, or Pitch Deck." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F0', alabaster: '#FFFDF9', champagne: '#F4EFE4',
+            obsidian: '#121110', charcoal: '#24211E', muted: '#5E574E',
+            gold: '#B8924A', goldbright: '#D4B06A', goldsoft: '#EFE5D1',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="estimator" class="ivory-canvas min-h-screen antialiased selection:bg-goldsoft selection:text-obsidian">
+  <div id="site-header-mount"></div>
+
+  <main class="py-16 sm:py-20 px-5 sm:px-8">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-2xl mb-12">
+        <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold mb-2">Interactive Quote Calculator</p>
+        <h1 class="font-display text-4xl sm:text-6xl font-semibold text-obsidian leading-tight mb-4">
+          Estimate your project in seconds
+        </h1>
+        <p class="text-base text-muted leading-relaxed">
+          Select your primary deliverable, scope size, and optional add-ons to see a transparent INR estimate and delivery window before reaching out.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <!-- Left Controls -->
+        <div class="lg:col-span-7 bg-alabaster border border-obsidian/10 rounded-2xl p-7 sm:p-9 space-y-6">
+          <div>
+            <label for="est-type" class="block text-xs font-bold uppercase tracking-wider text-muted mb-2">1. Primary Service</label>
+            <select id="est-type" class="w-full rounded-xl bg-ivory border border-obsidian/15 px-4 py-3.5 text-sm font-medium text-obsidian focus:outline-none focus:border-gold">
+              <option value="website" selected>Website UI &amp; Front-End Build</option>
+              <option value="brand">Logo &amp; Brand Identity</option>
+              <option value="mobile">Mobile App UI/UX (iOS &amp; Android)</option>
+              <option value="social">Social Media &amp; Instagram Kit</option>
+              <option value="deck">Investor Pitch Deck &amp; Profile</option>
+            </select>
+          </div>
+
+          <div>
+            <span class="block text-xs font-bold uppercase tracking-wider text-muted mb-2.5">2. Project Scope</span>
+            <div class="grid grid-cols-3 gap-2.5">
+              <label class="cursor-pointer">
+                <input type="radio" name="est-scale" value="essential" class="sr-only peer" />
+                <div class="text-center py-3 px-2 rounded-xl bg-ivory border border-obsidian/15 peer-checked:bg-obsidian peer-checked:text-ivory peer-checked:border-obsidian transition-colors">
+                  <p class="text-xs font-bold">Essential</p>
+                  <p class="text-[10px] opacity-70 mt-0.5">Focused MVP</p>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="est-scale" value="growth" checked class="sr-only peer" />
+                <div class="text-center py-3 px-2 rounded-xl bg-ivory border border-obsidian/15 peer-checked:bg-obsidian peer-checked:text-ivory peer-checked:border-obsidian transition-colors">
+                  <p class="text-xs font-bold">Growth</p>
+                  <p class="text-[10px] opacity-70 mt-0.5">Most Common</p>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="est-scale" value="flagship" class="sr-only peer" />
+                <div class="text-center py-3 px-2 rounded-xl bg-ivory border border-obsidian/15 peer-checked:bg-obsidian peer-checked:text-ivory peer-checked:border-obsidian transition-colors">
+                  <p class="text-xs font-bold">Flagship</p>
+                  <p class="text-[10px] opacity-70 mt-0.5">Full Custom</p>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <span class="block text-xs font-bold uppercase tracking-wider text-muted mb-2.5">3. Optional Add-Ons</span>
+            <div id="est-addons" class="grid sm:grid-cols-2 gap-2.5">
+              <label class="cursor-pointer flex items-center gap-3 p-3.5 rounded-xl bg-ivory border border-obsidian/12 hover:border-gold/60 transition-colors">
+                <input type="checkbox" value="prototype" class="accent-obsidian w-4 h-4 rounded" />
+                <span class="text-xs font-medium text-obsidian">Clickable Figma Prototype</span>
+              </label>
+              <label class="cursor-pointer flex items-center gap-3 p-3.5 rounded-xl bg-ivory border border-obsidian/12 hover:border-gold/60 transition-colors">
+                <input type="checkbox" value="brandkit" class="accent-obsidian w-4 h-4 rounded" />
+                <span class="text-xs font-medium text-obsidian">Editable Canva Brand Kit</span>
+              </label>
+              <label class="cursor-pointer flex items-center gap-3 p-3.5 rounded-xl bg-ivory border border-obsidian/12 hover:border-gold/60 transition-colors">
+                <input type="checkbox" value="frontend" class="accent-obsidian w-4 h-4 rounded" />
+                <span class="text-xs font-medium text-obsidian">Responsive Front-End Code</span>
+              </label>
+              <label class="cursor-pointer flex items-center gap-3 p-3.5 rounded-xl bg-ivory border border-obsidian/12 hover:border-gold/60 transition-colors">
+                <input type="checkbox" value="rush" class="accent-obsidian w-4 h-4 rounded" />
+                <span class="text-xs font-medium text-obsidian">Priority Fast-Track Delivery</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Live Summary Card -->
+        <div class="lg:col-span-5 bg-obsidian text-ivory border border-gold/35 rounded-2xl p-7 sm:p-9 flex flex-col justify-between">
+          <div>
+            <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-goldbright mb-2">Estimated Investment</p>
+            <p id="est-price-range" class="font-display text-4xl sm:text-5xl font-bold text-ivory leading-tight">₹29,500 – ₹47,500</p>
+            <p class="text-xs text-ivory/65 mt-2">
+              Estimated Timeline: <strong id="est-timeline" class="text-goldbright">2 – 3 Weeks</strong>
+            </p>
+
+            <div class="mt-6 pt-6 border-t border-gold/20">
+              <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-ivory/60 mb-2">Selected Configuration</p>
+              <p id="est-summary-text" class="text-sm text-ivory/90 leading-relaxed">Website UI &amp; Front-End Build (Growth Scope)</p>
+            </div>
+
+            <ul class="mt-6 space-y-2 text-xs text-ivory/75">
+              <li>&mdash; 100% source file &amp; asset ownership included</li>
+              <li>&mdash; Direct founder-led design &amp; communication</li>
+              <li>&mdash; Structured revision rounds &amp; milestone billing</li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-gold/20">
+            <button onclick="lockEstimateAndPitch()" class="w-full bg-gold hover:bg-goldbright text-obsidian py-3.5 rounded-full text-xs font-bold uppercase tracking-[0.12em] transition-colors">
+              Lock Estimate &amp; Request Proposal &rarr;
+            </button>
+            <p class="text-[11px] text-ivory/55 text-center mt-3">Final pricing confirmed after a quick discovery brief.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

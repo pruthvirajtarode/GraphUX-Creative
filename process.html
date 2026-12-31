@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Process &amp; Industries — GraphUX Creative</title>
+  <meta name="description" content="Discover GraphUX Creative's transparent 4-step design process and the industries we partner with across India." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F0', alabaster: '#FFFDF9', champagne: '#F4EFE4',
+            obsidian: '#121110', charcoal: '#24211E', muted: '#5E574E',
+            gold: '#B8924A', goldbright: '#D4B06A', goldsoft: '#EFE5D1',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="process" class="ivory-canvas min-h-screen antialiased selection:bg-goldsoft selection:text-obsidian">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <!-- 4-Step Process -->
+    <section class="py-16 sm:py-20 px-5 sm:px-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+          <div class="max-w-2xl">
+            <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold mb-2">How We Collaborate</p>
+            <h1 class="font-display text-4xl sm:text-6xl font-semibold text-obsidian leading-tight mb-4">
+              A transparent 4-step process
+            </h1>
+            <p class="text-base text-muted leading-relaxed">
+              Every project follows a clear, milestone-driven workflow so you always know what is being crafted, when reviews happen, and what you will receive.
+            </p>
+          </div>
+          <button onclick="openPitchModal()" class="btn-obsidian rounded-full px-6 py-3.5 text-xs font-bold uppercase tracking-[0.1em] self-start md:self-auto shrink-0">
+            Begin Step 01 &rarr;
+          </button>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-alabaster border border-obsidian/10 rounded-2xl p-7 hover:border-gold transition-colors">
+            <span class="font-display text-3xl font-bold text-gold block mb-3">01</span>
+            <h2 class="font-display text-2xl font-bold text-obsidian mb-2">Discovery &amp; Brief</h2>
+            <p class="text-sm text-muted leading-relaxed">Share your business goals, target audience, deliverables, location, and budget in ₹ INR via our inquiry form or WhatsApp.</p>
+          </div>
+          <div class="bg-alabaster border border-obsidian/10 rounded-2xl p-7 hover:border-gold transition-colors">
+            <span class="font-display text-3xl font-bold text-gold block mb-3">02</span>
+            <h2 class="font-display text-2xl font-bold text-obsidian mb-2">Direction &amp; Strategy</h2>
+            <p class="text-sm text-muted leading-relaxed">We align on moodboards, wireframes, typography pairing, colour systems, and clear milestone timelines before full production.</p>
+          </div>
+          <div class="bg-alabaster border border-obsidian/10 rounded-2xl p-7 hover:border-gold transition-colors">
+            <span class="font-display text-3xl font-bold text-gold block mb-3">03</span>
+            <h2 class="font-display text-2xl font-bold text-obsidian mb-2">Design &amp; Refine</h2>
+            <p class="text-sm text-muted leading-relaxed">High-craft visuals and responsive UI screens refined collaboratively through dedicated, structured feedback rounds.</p>
+          </div>
+          <div class="bg-alabaster border border-obsidian/10 rounded-2xl p-7 hover:border-gold transition-colors">
+            <span class="font-display text-3xl font-bold text-gold block mb-3">04</span>
+            <h2 class="font-display text-2xl font-bold text-obsidian mb-2">Final Handover</h2>
+            <p class="text-sm text-muted leading-relaxed">Clean, organized Figma source files, editable Canva templates, print-ready artwork, and launch-ready code plus 14-day support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industries We Serve -->
+    <section class="py-20 px-5 sm:px-8 border-t border-obsidian/10 bg-alabaster/70">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal-up">
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold mb-2">Sectors &amp; Clients</p>
+            <h2 class="font-display text-4xl sm:text-5xl font-semibold text-obsidian">Industries we partner with</h2>
+          </div>
+          <p class="text-sm text-muted max-w-sm">Tailored visual systems and digital interfaces for ambitious businesses across India.</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 reveal-up">
+          <div class="bg-ivory border border-obsidian/10 rounded-xl p-5 text-center hover:border-gold transition-colors">
+            <p class="font-semibold text-sm text-obsidian">Startups &amp; SaaS</p>
+            <p class="text-xs text-muted mt-1">Web, App &amp; Pitch Decks</p>
+          </div>
+          <div class="bg-ivory border border-obsidian/10 rounded-xl p-5 text-center hover:border-gold transition-colors">
+            <p class="font-semibold text-sm text-obsidian">D2C &amp; Retail</p>
+            <p class="text-xs text-muted mt-1">Storefronts &amp; Branding</p>
+          </div>
+          <div class="bg-ivory border border-obsidian/10 rounded-xl p-5 text-center hover:border-gold transition-colors">
+            <p class="font-semibold text-sm text-obsidian">Clinics &amp; Wellness</p>
+            <p class="text-xs text-muted mt-1">Websites &amp; Social Kits</p>
+          </div>
+          <div class="bg-ivory border border-obsidian/10 rounded-xl p-5 text-center hover:border-gold transition-colors">
+            <p class="font-semibold text-sm text-obsidian">Real Estate</p>
+            <p class="text-xs text-muted mt-1">Brochures &amp; Landing UI</p>
+          </div>
+          <div class="bg-ivory border border-obsidian/10 rounded-xl p-5 text-center hover:border-gold transition-colors">
+            <p class="font-semibold text-sm text-obsidian">Education</p>
+            <p class="text-xs text-muted mt-1">Portals &amp; Infographics</p>
+          </div>
+          <div class="bg-ivory border border-obsidian/10 rounded-xl p-5 text-center hover:border-gold transition-colors">
+            <p class="font-semibold text-sm text-obsidian">Hospitality</p>
+            <p class="text-xs text-muted mt-1">Identity &amp; Campaigns</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

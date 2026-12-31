@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Client FAQ — GraphUX Creative</title>
+  <meta name="description" content="Answers to common client questions about starting a project, deliverables, revision rounds, timelines, and tools at GraphUX Creative." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F0', alabaster: '#FFFDF9', champagne: '#F4EFE4',
+            obsidian: '#121110', charcoal: '#24211E', muted: '#5E574E',
+            gold: '#B8924A', goldbright: '#D4B06A', goldsoft: '#EFE5D1',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="faq" class="ivory-canvas min-h-screen antialiased selection:bg-goldsoft selection:text-obsidian">
+  <div id="site-header-mount"></div>
+
+  <main class="py-16 sm:py-20 px-5 sm:px-8">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-14">
+        <span class="inline-block text-[11px] font-bold uppercase tracking-[0.2em] text-gold mb-2">FAQ</span>
+        <h1 class="font-display text-4xl sm:text-6xl font-semibold text-obsidian mb-4">Common client questions</h1>
+        <p class="text-base text-muted leading-relaxed">
+          Everything you need to know about working with GraphUX Creative, from onboarding to final file handover.
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <div class="faq-item open bg-alabaster border border-obsidian/10 rounded-xl px-6 py-5 cursor-pointer hover:border-gold/60 transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between gap-4">
+            <h2 class="font-semibold text-base text-obsidian">How do I start a project with GraphUX Creative?</h2>
+            <span class="faq-icon text-2xl font-light text-gold shrink-0">+</span>
+          </div>
+          <div class="faq-body">
+            <p class="text-sm text-muted leading-relaxed pt-3">Click “Start a Project” in the top bar or visit our Contact page to share your goals, city/state, budget in ₹ INR, and preferred deliverables. You can send your formatted brief directly via WhatsApp or Email in one click.</p>
+          </div>
+        </div>
+
+        <div class="faq-item bg-alabaster border border-obsidian/10 rounded-xl px-6 py-5 cursor-pointer hover:border-gold/60 transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between gap-4">
+            <h2 class="font-semibold text-base text-obsidian">What files and deliverables do I receive?</h2>
+            <span class="faq-icon text-2xl font-light text-gold shrink-0">+</span>
+          </div>
+          <div class="faq-body">
+            <p class="text-sm text-muted leading-relaxed pt-3">Depending on your service, you receive high-resolution PNG/JPG/PDF exports, editable Canva templates or Figma source files, brand colour/typography guidelines, and clean responsive code for web builds — with 100% commercial ownership.</p>
+          </div>
+        </div>
+
+        <div class="faq-item bg-alabaster border border-obsidian/10 rounded-xl px-6 py-5 cursor-pointer hover:border-gold/60 transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between gap-4">
+            <h2 class="font-semibold text-base text-obsidian">How does the revision process work?</h2>
+            <span class="faq-icon text-2xl font-light text-gold shrink-0">+</span>
+          </div>
+          <div class="faq-body">
+            <p class="text-sm text-muted leading-relaxed pt-3">Every project includes dedicated feedback rounds after the initial concept presentation so we can refine typography, layout, colors, and user flows until everything aligns with your business goals.</p>
+          </div>
+        </div>
+
+        <div class="faq-item bg-alabaster border border-obsidian/10 rounded-xl px-6 py-5 cursor-pointer hover:border-gold/60 transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between gap-4">
+            <h2 class="font-semibold text-base text-obsidian">Which tools do you use for design and development?</h2>
+            <span class="faq-icon text-2xl font-light text-gold shrink-0">+</span>
+          </div>
+          <div class="faq-body">
+            <p class="text-sm text-muted leading-relaxed pt-3">We design in Figma, Canva, and Adobe Photoshop, and build responsive front-ends using HTML5, CSS3, Bootstrap, JavaScript, and React.js.</p>
+          </div>
+        </div>
+
+        <div class="faq-item bg-alabaster border border-obsidian/10 rounded-xl px-6 py-5 cursor-pointer hover:border-gold/60 transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between gap-4">
+            <h2 class="font-semibold text-base text-obsidian">Do you work with clients outside Maharashtra?</h2>
+            <span class="faq-icon text-2xl font-light text-gold shrink-0">+</span>
+          </div>
+          <div class="faq-body">
+            <p class="text-sm text-muted leading-relaxed pt-3">Yes. While our studio is based in Nanded, Maharashtra, we collaborate seamlessly with startups and businesses across Mumbai, Pune, Bengaluru, Delhi NCR, Hyderabad, and Pan-India remotely.</p>
+          </div>
+        </div>
+
+        <div class="faq-item bg-alabaster border border-obsidian/10 rounded-xl px-6 py-5 cursor-pointer hover:border-gold/60 transition-colors" onclick="toggleFaq(this)">
+          <div class="flex items-center justify-between gap-4">
+            <h2 class="font-semibold text-base text-obsidian">How are payments structured?</h2>
+            <span class="faq-icon text-2xl font-light text-gold shrink-0">+</span>
+          </div>
+          <div class="faq-body">
+            <p class="text-sm text-muted leading-relaxed pt-3">Projects are billed in clear INR milestones — typically a kickoff booking milestone to begin design, followed by final balance upon approval before source file handover.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Still have questions? -->
+      <div class="mt-14 bg-alabaster border border-obsidian/10 rounded-2xl p-8 text-center">
+        <h3 class="font-display text-3xl font-semibold text-obsidian mb-2">Still have a specific question?</h3>
+        <p class="text-sm text-muted mb-6">Reach out directly via WhatsApp or our Contact page — we reply promptly during studio hours.</p>
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="contact.html" class="btn-obsidian rounded-full px-6 py-3 text-xs font-bold uppercase tracking-[0.1em]">Go to Contact Page &rarr;</a>
+          <a href="https://wa.me/919579266344" target="_blank" rel="noopener noreferrer" class="btn-gold-outline rounded-full px-6 py-3 text-xs font-bold uppercase tracking-[0.1em]">WhatsApp Us</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

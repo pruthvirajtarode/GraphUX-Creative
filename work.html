@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selected Work — GraphUX Creative</title>
+  <meta name="description" content="Explore selected UI/UX, website design, mobile app, brand identity, Instagram campaign, and pitch deck case studies by GraphUX Creative." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F0', alabaster: '#FFFDF9', champagne: '#F4EFE4',
+            obsidian: '#121110', charcoal: '#24211E', muted: '#5E574E',
+            gold: '#B8924A', goldbright: '#D4B06A', goldsoft: '#EFE5D1',
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="work" class="ivory-canvas min-h-screen antialiased selection:bg-goldsoft selection:text-obsidian">
+  <div id="site-header-mount"></div>
+
+  <main class="py-16 sm:py-20 px-5 sm:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="max-w-2xl mb-12">
+        <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold mb-2">Selected Work</p>
+        <h1 class="font-display text-4xl sm:text-6xl font-semibold text-obsidian leading-tight mb-4">
+          Design crafted for business growth
+        </h1>
+        <p class="text-base text-muted leading-relaxed">
+          Explore curated studio case studies across websites, mobile applications, brand identities, social campaigns, and investor decks. Select any project to inspect deliverables and outcomes.
+        </p>
+      </div>
+
+      <!-- Filter Pills -->
+      <div class="flex flex-wrap gap-2.5 mb-10" id="portfolio-filters">
+        <button class="filter-pill active px-5 py-2.5 rounded-full border border-obsidian/15 text-xs font-bold uppercase tracking-wider" data-filter="all">All Work (5)</button>
+        <button class="filter-pill px-5 py-2.5 rounded-full bg-alabaster border border-obsidian/15 text-obsidian text-xs font-bold uppercase tracking-wider hover:border-gold" data-filter="uiux">UI/UX &amp; Apps (2)</button>
+        <button class="filter-pill px-5 py-2.5 rounded-full bg-alabaster border border-obsidian/15 text-obsidian text-xs font-bold uppercase tracking-wider hover:border-gold" data-filter="graphic">Branding &amp; Social (3)</button>
+      </div>
+
+      <!-- Full Portfolio Grid -->
+      <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <!-- Bottom CTA -->
+      <div class="mt-20 bg-alabaster border border-obsidian/10 rounded-2xl p-8 sm:p-12 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-gold mb-1.5">Next Step</p>
+          <h2 class="font-display text-3xl sm:text-4xl font-semibold text-obsidian">Want results like these for your brand?</h2>
+          <p class="text-sm text-muted mt-1">Explore transparent starting packages or calculate a custom quote.</p>
+        </div>
+        <div class="flex flex-wrap gap-3 shrink-0">
+          <a href="packages.html" class="btn-gold-outline rounded-full px-6 py-3 text-xs font-bold uppercase tracking-[0.1em]">View Packages</a>
+          <button onclick="openPitchModal()" class="btn-obsidian rounded-full px-6 py-3 text-xs font-bold uppercase tracking-[0.1em]">Start a Project &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
